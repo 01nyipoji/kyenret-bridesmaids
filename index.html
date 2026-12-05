@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8eeeb">
+  <title>A little question for you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Play background music">
+    <span class="music-icon">♫</span><span id="musicLabel">Play our song</span>
+  </button>
+  <audio id="backgroundMusic" loop preload="none"></audio>
+
+  <main class="page-shell">
+    <div class="top-note">A LITTLE NOTE, JUST FOR YOU</div>
+    <section class="invitation-card" id="invitation">
+      <div class="flower flower-one">✿</div>
+      <div class="flower flower-two">❀</div>
+      <p class="eyebrow">TO MY DEAR <span id="recipientLabel">FRIEND</span></p>
+      <h1>I've got a question<br><em>for you...</em></h1>
+
+      <div class="photo-wrap">
+        <div class="photo-tape"></div>
+        <img id="friendPhoto" src="assets/photos/replace-with-photo.jpg" alt="A favourite memory together">
+        <p class="photo-caption" id="photoCaption">A favourite memory with you</p>
+      </div>
+
+      <div class="message">
+        <p class="opening-line">I have my man...</p>
+        <p>But I still need my sister.</p>
+        <p class="body-copy" id="personalMessage">
+          You've been part of my story, and I can't imagine celebrating this beautiful chapter without you by my side.
+        </p>
+      </div>
+
+      <h2>Will you be my<br><em>bridesmaid?</em></h2>
+
+      <div class="countdown-panel">
+        <p class="eyebrow">COUNTING DOWN TO THE BIG DAY</p>
+        <div class="countdown" id="countdown">
+          <div><strong id="days">—</strong><span>days</span></div>
+          <div><strong id="hours">—</strong><span>hours</span></div>
+          <div><strong id="minutes">—</strong><span>minutes</span></div>
+          <div><strong id="seconds">—</strong><span>seconds</span></div>
+        </div>
+        <p class="wedding-date" id="weddingDateLabel"></p>
+      </div>
+      <div class="button-area">
+        <button class="yes-button" id="yesButton" type="button">YES, I'M IN! <span>♡</span></button>
+        <button class="no-button" id="noButton" type="button">No 🙈</button>
+      </div>
+      <p class="tiny-note" id="tinyNote">Choose wisely. I know where you live. ♡</p>
+      <p class="signature">With all my love, <span id="brideName">Your girl</span></p>
+    </section>
+
+    <section class="success-card hidden" id="successCard" aria-live="polite">
+      <div class="success-flower">✿</div>
+      <p class="eyebrow">SHE SAID YES!</p>
+      <h1>It's official,<br><em id="successName">bestie!</em></h1>
+      <p class="success-copy">I knew I could count on you! Get ready for all the happy tears, laughter, outfit discussions and unforgettable memories. I am so lucky to have you beside me.</p>
+      <a class="group-button" id="groupLink" href="#" target="_blank" rel="noopener">JOIN THE BRIDESMAIDS GROUP ↗</a>
+      <p class="tiny-note">Let the wedding adventures begin. ♡</p>
+    </section>
+    <footer>MADE WITH LOVE <span>✿</span></footer>
+  </main>
+  <script src="bridesmaids.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
